@@ -49,9 +49,9 @@ During the time of the COVID-19 pandemic, it is very important for the patient t
 ### Hospital
 
 - Hospital can be added/updated/removed by the admin.
-- Hospital hs a list of facilities.
+- Hospital has a list of facilities.
 - Hospital belongs to a location.
-- Hospital has many beds.
+- Hospital has beds.
 - Hospital can be searched by location, bed availability, and facilities.
 
 ### Bed
